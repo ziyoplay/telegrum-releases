@@ -1,0 +1,1 @@
+import{j_ as e,nk as t}from"./index-vO1Uy1IJ.js";function n(n,r){let i=e(n);t(()=>{if(typeof r!=`number`)return;let e=setTimeout(()=>i(),r);return()=>clearTimeout(e)},[r])}export{n as t};

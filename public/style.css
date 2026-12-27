@@ -52,10 +52,21 @@ fieldset span { display: block; padding: .55rem 1.05rem; border: 1px solid var(-
 fieldset label:hover span { border-color: var(--accent); }
 fieldset input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 fieldset input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 3px; }
-.window { display: grid; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 24px 60px -28px #0008; }
+.window { display: grid; grid-template-columns: minmax(0, 1fr); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 24px 60px -28px #0008; }
 .window img { grid-area: 1 / 1; width: 100%; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
 :root:has(#shafaq:checked) .shafaq, :root:has(#shisha:checked) .shisha, :root:has(#desktop:checked) .desktop,
 :root:has(#neon:checked) .neon, :root:has(#kartalar:checked) .kartalar, :root:has(#minimal:checked) .minimal { opacity: 1; visibility: visible; }
+
+.window iframe { grid-area: 1 / 1; width: 100%; height: 100%; border: 0; opacity: 0; transition: opacity .3s; }
+.window.live iframe { opacity: 1; }
+.window.live img { visibility: hidden !important; }
+.window.loading::after {
+  content: ""; grid-area: 1 / 1; place-self: center; width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  border: 4px solid var(--line); border-top-color: var(--accent); animation: turn .8s linear infinite;
+}
+@keyframes turn { to { rotate: 1turn; } }
+.try { grid-area: 1 / 1; place-self: center; z-index: 1; border: 0; font: 500 1.0625rem Roboto, system-ui, sans-serif; cursor: pointer; box-shadow: 0 8px 30px #0006; }
+.try[hidden] { display: none; }
 
 .features, .install, .phone, .faq { padding-top: 6rem; }
 .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; align-items: center; margin-bottom: 5rem; }
@@ -84,5 +95,6 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 
   .features, .install, .phone, .faq { padding-top: 4rem; }
   /* The whole window would be unreadable on a phone: show its left part */
   .window img { width: auto; max-width: none; height: 400px; }
+  .window.live { height: min(640px, 80svh); }
 }
 @media (prefers-reduced-motion: reduce) { *, html { transition: none !important; scroll-behavior: auto; } }

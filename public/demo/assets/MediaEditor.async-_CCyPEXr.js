@@ -1,0 +1,1 @@
+import{Lr as e,WO as t,Ww as n}from"./index-vO1Uy1IJ.js";var r=r=>{let i=e(n.Extra,`MediaEditor`,!r.isOpen);return i?t(i,{...r}):void 0};export{r as t};

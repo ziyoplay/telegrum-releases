@@ -36,12 +36,12 @@
   <section class="wrap designs" aria-label="Dizaynlar">
     <fieldset>
       <legend>Dizaynni almashtirib ko‘ring</legend>
-      <label><input type="radio" name="design" id="shafaq" checked><span>Shafaq</span></label>
-      <label><input type="radio" name="design" id="shisha"><span>Shisha</span></label>
-      <label><input type="radio" name="design" id="desktop"><span>Desktop</span></label>
-      <label><input type="radio" name="design" id="neon"><span>Neon</span></label>
-      <label><input type="radio" name="design" id="kartalar"><span>Kartalar</span></label>
-      <label><input type="radio" name="design" id="minimal"><span>Minimal</span></label>
+      <label><input type="radio" name="design" id="shafaq" value="aurora" checked><span>Shafaq</span></label>
+      <label><input type="radio" name="design" id="shisha" value="classic"><span>Shisha</span></label>
+      <label><input type="radio" name="design" id="desktop" value="desktop"><span>Desktop</span></label>
+      <label><input type="radio" name="design" id="neon" value="neon"><span>Neon</span></label>
+      <label><input type="radio" name="design" id="kartalar" value="cards"><span>Kartalar</span></label>
+      <label><input type="radio" name="design" id="minimal" value="minimal"><span>Minimal</span></label>
     </fieldset>
     <div class="window">
       <img class="shafaq" src="/img/shafaq.webp" width="1000" height="625" alt="Shafaq dizayni: pushti va moviy fon, oq panellar">
@@ -50,8 +50,9 @@
       <img class="neon" src="/img/neon.webp" width="1000" height="625" alt="Neon dizayni: qora fon va yorqin chiziqlar">
       <img class="kartalar" src="/img/kartalar.webp" width="1000" height="625" alt="Kartalar dizayni: har bir chat alohida kartada">
       <img class="minimal" src="/img/minimal.webp" width="1000" height="625" alt="Minimal dizayni: tekis qora fon, bezaksiz">
+      <button class="button try" type="button" hidden>Sinab ko‘rish</button>
     </div>
-    <p class="note">Rasmlardagi ism va xabarlar namuna uchun yozilgan.</p>
+    <p class="note">Bu ishlaydigan namuna: chatni oching, xabar yozing, Sozlamalar → Umumiy bo‘limini ko‘ring. Ismlar va suhbatlar o‘ylab topilgan, yozganlaringiz Telegram’ga yuborilmaydi.</p>
   </section>
 
   <section class="wrap features" id="imkoniyatlar">
@@ -110,5 +111,6 @@
   <p><a href="https://github.com/ziyoplay/telegrum-releases/releases">Barcha versiyalar</a></p>
 </footer>
 <script src="/download.js" defer></script>
+<script src="/demo.js" type="module"></script>
 </body>
 </html>
